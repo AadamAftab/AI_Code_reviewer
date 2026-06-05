@@ -1,0 +1,45 @@
+# ==========================================
+# 🐍 Python & Virtual Environments
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.local
+.env.*.local
+
+# ==========================================
+# 📦 Node / Frontend Dependencies
+# ==========================================
+node_modules/
+/frontend/.next/
+/frontend/out/
+.npm
+├── .eslintcache
+.next
+
+# ==========================================
+# 💾 Databases & Local Infrastructure
+# ==========================================
+# Ignore local Docker database volume mounts
+.database_data/
+postgres_data/
+*.db
+*.sqlite3
+
+# ==========================================
+# 🖥️ IDEs, Editors & OS junk
+# ==========================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db
